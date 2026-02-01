@@ -13,7 +13,7 @@ main {display: grid;
     gap: 20px;
     padding: 20px;}
 
-footer {background: #57585a;
+footer {background: #272829;
     color: white;
     padding: 15px;
     text-align: center;}
@@ -60,6 +60,7 @@ footer {background: #57585a;
     align-items: stretch;
     gap: 10px; 
     width: 100%;
+    
 }
 .card button.button2 {
     background: #e1a2f1;
@@ -69,4 +70,49 @@ footer {background: #57585a;
     background: #7b4df8;
     
 }
- 
+header { 
+    width: 100%;  
+    height: 200px;  
+    background: linear-gradient(45deg, #7b4df8, #e1a2f1);
+    margin-bottom: 30px;  
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px;
+    margin-top: 0;
+    color: white;
+
+}
+
+
+.footer-button {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.footer-button button {
+    background-color: #74767a;
+    border-radius: 4px;
+    padding: 8px 20px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: white;
+}
+menu{
+    flex-direction: row-reverse;
+    max-width: 800px; 
+    background-color: white; 
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #ddd; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    display: flex;
+}
+
+
+
+
+
+
+
