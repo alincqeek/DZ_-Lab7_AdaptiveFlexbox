@@ -99,16 +99,76 @@ header {
     font-size: 14px;
     color: white;
 }
-menu{
-    flex-direction: row-reverse;
-    max-width: 800px; 
-    background-color: white; 
-    padding: 30px;
-    border-radius: 10px;
-    border: 1px solid #ddd; 
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+
+
+.main-container {
     display: flex;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: flex-start; 
 }
+
+
+
+.menu-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+
+.menu-title {
+    margin: 0;
+    padding-bottom: 10px;
+    color: #333;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.menu-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+.menu-link {
+    display: block;
+    padding: 12px 15px;
+    text-decoration: none;
+    color: #555;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: #f5f7fa;
+    border-left: 3px solid #7b4df8;
+}
+
+
+
+.menu-info {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.menu-text {
+    margin: 0;
+    color: #666;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+
+
+
+
+
 
 
 
